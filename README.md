@@ -1,3 +1,12 @@
+# Ok
+
+<img width="350" height="346" alt="IMG_8438" src="https://github.com/user-attachments/assets/001816f7-b130-4ceb-b9d0-b5dd66689866" />
+
+
+
+
+
+
 # Lord im 1 zip
 <img width="645" height="1398" alt="IMG_7168" src="https://github.com/user-attachments/assets/a19f5773-b8ef-481f-a38f-4a07035850ee" />
 
