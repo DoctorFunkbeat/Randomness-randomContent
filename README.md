@@ -1,6 +1,4 @@
-# Ok
 
-<img width="350" height="346" alt="IMG_8438" src="https://github.com/user-attachments/assets/001816f7-b130-4ceb-b9d0-b5dd66689866" />
 
 
 
